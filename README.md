@@ -13,7 +13,6 @@ I enjoy exploring new technologies, developing meaningful projects and continuou
 - 🎓 Pursuing B.E. in Information Science and Engineering (2024–2028).
 - 💻 Interested in Software Development and Full-Stack Development.
 - 🌱 Currently strengthening my Java, DSA and Web Development skills.
-- 🏆 Runner-up in the R&D Domain at CEATHERION-2026.
 - 🔍 Interested in building practical, innovative technology solutions.
 - 🤝 Open to learning opportunities, collaborations and internships.
 
