@@ -4,7 +4,7 @@
 
 I'm a third-year Information Science and Engineering student at **Canara Engineering College**, passionate about software development, problem-solving and building practical technology solutions.
 
-I enjoy exploring new technologies, developing meaningful projects and continuously improving my technical skills.
+I enjoy exploring new technologies, developing meaningful projects and continuously
 
 ---
 
