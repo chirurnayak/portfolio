@@ -1,5 +1,3 @@
-# portfolio
-Chirag  R Nayak  
 # 👋 Hi, I'm Chirag R Nayak
 
 ### Aspiring Software Developer | Information Science & Engineering Student
