@@ -50,7 +50,6 @@ Git | GitHub | VS Code
 | Smart Receipt Analysis System | Receipt information extraction and transaction management | React, TypeScript, OCR |
 | Train Seat Reservation | Database-integrated train reservation application | Java, JDBC, SQLite |
 | ATM Interface | ATM operation simulation application | Java, OOP |
-| To-Do List | Task management application | HTML, CSS, JavaScript |
 
 ---
 
