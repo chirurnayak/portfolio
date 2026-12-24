@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111524" />
+      <stop offset="100%" stop-color="#08090D" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="12" y1="12" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bgGrad)" />
+  <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" stroke="url(#accentGrad)" stroke-opacity="0.35" stroke-width="2" />
+  <path
+    d="M39 21.5C36.8 19.6 33.9 18.5 30.8 18.5C23.5 18.5 18 24.1 18 32C18 39.9 23.5 45.5 30.8 45.5C34 45.5 36.9 44.3 39.1 42.3"
+    stroke="url(#accentGrad)"
+    stroke-width="4.5"
+    stroke-linecap="round"
+  />
+  <circle cx="44" cy="42" r="3.5" fill="#8B5CF6" />
+</svg>
