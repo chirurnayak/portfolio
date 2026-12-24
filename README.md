@@ -68,10 +68,10 @@ Git | GitHub | VS Code
 Canara Engineering College | 2024–2028
 
 **Pre-University – CBSE Science**  
-Jawahar Navodaya Vidyalaya | 83%
+Jawahar Navodaya Vidyalaya | 83.4%
 
 **Secondary Education – CBSE**  
-Jawahar Navodaya Vidyalaya | 93%
+Jawahar Navodaya Vidyalaya | 92.2%
 
 ---
 
