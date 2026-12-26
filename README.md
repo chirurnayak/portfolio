@@ -1,101 +1,72 @@
-# 👋 Hi, I'm Chirag R Nayak
+# Chirag R Nayak | Developer Portfolio
 
-### Aspiring Software Developer | Information Science & Engineering Student
+### Aspiring Software Developer | Third-Year Information Science & Engineering Student
 
-I'm a third-year Information Science and Engineering student at **Canara Engineering College**, passionate about software development, problem-solving and building practical technology solutions.
-
-I enjoy exploring new technologies, developing meaningful projects and continuously improving my technical skills.
+🌐 **Live Portfolio:** https://portfolio-xi-ten-uulc0k1u8g.vercel.app/
 
 ---
 
-## 🚀 About Me
+## About Me
 
-- 🎓 Pursuing B.E. in Information Science and Engineering (2024–2028).
-- 💻 Interested in Software Development and Full-Stack Development.
-- 🌱 Currently strengthening my Java, DSA and Web Development skills.
-- 🔍 Interested in building practical, innovative technology solutions.
-- 🤝 Open to learning opportunities, collaborations and internships.
+I'm Chirag R Nayak, a third-year Information Science and Engineering student at Canara Engineering College, passionate about software development, problem-solving and building practical technology solutions.
 
----
+I enjoy exploring new technologies, developing applications and continuously improving my technical skills.
 
-## 🛠️ Technical Skills
+## Technical Skills
 
-**Programming Languages**
+- **Programming:** Java, C, JavaScript
+- **Frontend:** HTML5, CSS3, Bootstrap, React.js
+- **Backend & Database:** SQL, JDBC, SQLite
+- **Core CS:** OOP, Data Structures, DBMS, Operating Systems, Computer Networks
+- **Tools:** Git, GitHub, VS Code
 
-Java | C | JavaScript
+## Featured Projects
 
-**Frontend Development**
+| Project | Description |
+|---|---|
+| ExamMate AI | AI-powered examination preparation assistant |
+| Trinetra | AI-assisted accessibility solution for visually impaired individuals |
+| Smart Receipt Analysis System | Receipt information extraction and transaction management |
+| Train Seat Reservation | Java-based train reservation application |
+| ATM Interface | Java-based ATM simulation |
+| To-Do List | Task management application |
 
-HTML5 | CSS3 | Bootstrap | React.js
-
-**Backend & Database**
-
-SQL | JDBC | SQLite
-
-**Core Computer Science**
-
-OOP | Data Structures | DBMS | Operating Systems | Computer Networks
-
-**Tools & Platforms**
-
-Git | GitHub | VS Code
-
----
-
-## 💻 Featured Projects
-
-| Project | Description | Technologies |
-|---|---|---|
-| ExamMate AI | AI-powered examination preparation assistant | React, FastAPI, Python, Gemini API |
-| Trinetra | AI-assisted accessibility solution for visually impaired individuals | Computer Vision, OCR, AI |
-| Smart Receipt Analysis System | Receipt information extraction and transaction management | React, TypeScript, OCR |
-| Train Seat Reservation | Database-integrated train reservation application | Java, JDBC, SQLite |
-| ATM Interface | ATM operation simulation application | Java, OOP |
-
----
-
-## 🏆 Achievements & Certifications
+## Achievements
 
 - 🥈 Runner-up – Research and Development Domain, CEATHERION-2026.
 - 📜 NPTEL Java Certification.
 - 📜 Spoken Tutorial Docker Certification.
 - 📜 SoloLearn Java Intermediate.
 
----
+## Education
 
-## 🎓 Education
+**B.E. – Information Science and Engineering**  
+Canara Engineering College | 2024–2028  
+Currently pursuing third year.
 
-**Bachelor of Engineering – Information Science and Engineering**  
-Canara Engineering College | 2024–2028
+**CBSE Science – Pre-University**  
+Jawahar Navodaya Vidyalaya | 83%
 
-**Pre-University – CBSE Science**  
-Jawahar Navodaya Vidyalaya | 83.4%
+**CBSE – Secondary Education**  
+Jawahar Navodaya Vidyalaya | 93%
 
-**Secondary Education – CBSE**  
-Jawahar Navodaya Vidyalaya | 92.2%
+## Tech Stack Used for This Portfolio
 
----
+- React.js
+- Vite
+- JavaScript
+- CSS3
+- Framer Motion
+- Lucide React
 
-## 🌐 Connect With Me
+## Connect With Me
 
-- 💼 LinkedIn: [Chirag R Nayak](https://linkedin.com/in/chirag-r-nayak)
-- 💻 GitHub: [chirurnayak](https://github.com/chirurnayak)
-
----
-
-## 📌 About This Portfolio
-
-This repository contains the source code of my personal developer portfolio.
-
-It showcases my:
-- Technical skills
-- Development projects
-- Academic background
-- Achievements and certifications
-- Contact information
-
-**Built with:** React.js, Vite, JavaScript, CSS3 and Framer Motion.
+- **Portfolio:** https://portfolio-xi-ten-uulc0k1u8g.vercel.app/
+- **GitHub:** https://github.com/chirurnayak
+- **LinkedIn:** https://linkedin.com/in/chirag-r-nayak
 
 ---
 
-⭐ Thanks for visiting my repository! Feel free to explore my projects and connect with me.
+⭐ If you find my work interesting, feel free to explore my projects and connect with me.
+
+© 2026 Chirag R Nayak. All Rights Reserved.
