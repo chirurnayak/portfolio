@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { FolderGit2, Github, Award, ArrowUpRight } from 'lucide-react';
+import { FolderGit2, Github, Award, ArrowUpRight, ExternalLink } from 'lucide-react';
 import { PROJECTS } from '../data/portfolioData';
 
 export default function Projects() {
@@ -16,7 +16,7 @@ export default function Projects() {
           <span className="section-eyebrow">Projects</span>
           <h2 className="section-title">Featured Work &amp; Applications</h2>
           <p className="section-subtitle">
-            A selection of academic, AI-assisted, and software engineering projects I have built.
+            Projects from my resume, each linked directly to its corresponding GitHub repository.
           </p>
         </motion.div>
 
@@ -45,6 +45,9 @@ export default function Projects() {
                 </div>
 
                 <h3 className="project-title">{project.title}</h3>
+                {project.role && (
+                  <p className="project-role">Role: {project.role}</p>
+                )}
                 <p className="project-description">{project.description}</p>
 
                 {project.achievement && (
@@ -62,20 +65,33 @@ export default function Projects() {
                 </div>
 
                 <div className="project-actions">
-                  <a
-                    href={project.githubUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="project-github-btn"
-                    aria-label={`View ${project.title} on GitHub`}
-                  >
-                    <Github size={16} />
-                    <span>GitHub</span>
-                    <ArrowUpRight size={14} />
-                  </a>
-                  {project.isPlaceholderRepo && (
-                    <span className="project-repo-note">Profile link (repo TBD)</span>
-                  )}
+                  <div className="project-btn-group">
+                    {project.liveUrl && (
+                      <a
+                        href={project.liveUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="project-live-btn"
+                        aria-label={`View live demo of ${project.title}`}
+                      >
+                        <ExternalLink size={15} />
+                        <span>View Project</span>
+                      </a>
+                    )}
+                    {project.githubUrl && (
+                      <a
+                        href={project.githubUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="project-github-btn"
+                        aria-label={`View source code for ${project.title} on GitHub`}
+                      >
+                        <Github size={16} />
+                        <span>View Source Code</span>
+                        <ArrowUpRight size={14} />
+                      </a>
+                    )}
+                  </div>
                 </div>
               </div>
             </motion.article>

@@ -1,12 +1,15 @@
 import { motion } from 'framer-motion';
-import { Trophy, BadgeCheck, Lightbulb } from 'lucide-react';
+import { Trophy, Users, Medal, Mic, HelpCircle, Award } from 'lucide-react';
 import { ACHIEVEMENTS } from '../data/portfolioData';
 
-function getIcon(type) {
-  if (type === 'Achievement') return Trophy;
-  if (type === 'Project Innovation') return Lightbulb;
-  return BadgeCheck;
-}
+const ICON_MAP = {
+  Achievement: Trophy,
+  'Project Leadership': Users,
+  Sports: Medal,
+  Leadership: Award,
+  'Public Speaking': Mic,
+  Quiz: HelpCircle,
+};
 
 export default function Achievements() {
   return (
@@ -19,17 +22,17 @@ export default function Achievements() {
           viewport={{ once: true, amount: 0.25 }}
           transition={{ duration: 0.5 }}
         >
-          <span className="section-eyebrow">Experience &amp; Achievements</span>
-          <h2 className="section-title">Milestones, Competitions &amp; Certifications</h2>
+          <span className="section-eyebrow">Achievements &amp; Activities</span>
+          <h2 className="section-title">Hackathons, Leadership &amp; Extra-Curriculars</h2>
           <p className="section-subtitle">
-            Competitions, technical initiatives, and verified certifications completed along my
-            academic journey.
+            Competitions, team leadership, sports, and campus activities alongside my engineering
+            studies.
           </p>
         </motion.div>
 
         <div className="timeline">
           {ACHIEVEMENTS.map((item, index) => {
-            const IconComponent = getIcon(item.type);
+            const IconComponent = ICON_MAP[item.type] || Trophy;
             const isViolet = item.accent === 'violet';
 
             return (

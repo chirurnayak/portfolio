@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Mail, Github, Linkedin, Send, Info, CheckCircle2 } from 'lucide-react';
+import { Mail, Phone, MapPin, Github, Linkedin, Send, Info, CheckCircle2, Download } from 'lucide-react';
 import { PERSONAL_INFO } from '../data/portfolioData';
 
 const INITIAL_FORM = {
@@ -71,8 +71,8 @@ export default function Contact() {
           <span className="section-eyebrow">Contact</span>
           <h2 className="section-title">Let&apos;s Build Something Together.</h2>
           <p className="section-subtitle">
-            Open to internship opportunities, collaborative projects, and software engineering
-            discussions.
+            Open to software development internship opportunities, collaborative projects, and
+            engineering discussions.
           </p>
         </motion.div>
 
@@ -87,21 +87,40 @@ export default function Contact() {
             <div>
               <h3>Direct Channels</h3>
               <p className="contact-info-text">
-                Feel free to reach out through GitHub, LinkedIn, or update the email placeholder
-                below with your preferred address.
+                Reach out directly via email, phone, GitHub, or LinkedIn.
               </p>
             </div>
 
             <div className="contact-links">
-              <a href={`mailto:${PERSONAL_INFO.emailPlaceholder}`} className="contact-link-item">
+              <a href={`mailto:${PERSONAL_INFO.email}`} className="contact-link-item">
                 <span className="contact-link-icon" aria-hidden="true">
                   <Mail size={18} />
                 </span>
                 <span>
-                  <span className="contact-link-label">Email (Placeholder)</span>
-                  <span className="contact-link-value">{PERSONAL_INFO.emailPlaceholder}</span>
+                  <span className="contact-link-label">Email</span>
+                  <span className="contact-link-value">{PERSONAL_INFO.email}</span>
                 </span>
               </a>
+
+              <a href={`tel:${PERSONAL_INFO.phone}`} className="contact-link-item">
+                <span className="contact-link-icon" aria-hidden="true">
+                  <Phone size={18} />
+                </span>
+                <span>
+                  <span className="contact-link-label">Phone</span>
+                  <span className="contact-link-value">+91 {PERSONAL_INFO.phone}</span>
+                </span>
+              </a>
+
+              <div className="contact-link-item">
+                <span className="contact-link-icon" aria-hidden="true">
+                  <MapPin size={18} />
+                </span>
+                <span>
+                  <span className="contact-link-label">Location</span>
+                  <span className="contact-link-value">{PERSONAL_INFO.location}</span>
+                </span>
+              </div>
 
               <a
                 href={PERSONAL_INFO.github}
@@ -130,6 +149,20 @@ export default function Contact() {
                 <span>
                   <span className="contact-link-label">LinkedIn</span>
                   <span className="contact-link-value">linkedin.com/in/chirag-r-nayak</span>
+                </span>
+              </a>
+
+              <a
+                href="/Chirag_R_Nayak_Resume.pdf"
+                download="Chirag_R_Nayak_Resume.pdf"
+                className="contact-link-item"
+              >
+                <span className="contact-link-icon" aria-hidden="true">
+                  <Download size={18} />
+                </span>
+                <span>
+                  <span className="contact-link-label">Resume (PDF)</span>
+                  <span className="contact-link-value">Download Chirag_R_Nayak_Resume.pdf</span>
                 </span>
               </a>
             </div>
@@ -236,10 +269,10 @@ export default function Contact() {
                 <div className="form-notice" role="status">
                   <CheckCircle2 size={18} style={{ flexShrink: 0, marginTop: 2 }} />
                   <span>
-                    Form validated! No backend email service is connected yet, so this message was
-                    not transmitted. Please reach out via LinkedIn, GitHub, or{' '}
+                    Form validated! Since no backend email service is configured, this message was
+                    not sent automatically. Click to{' '}
                     <a
-                      href={`mailto:${PERSONAL_INFO.emailPlaceholder}?subject=${encodeURIComponent(
+                      href={`mailto:${PERSONAL_INFO.email}?subject=${encodeURIComponent(
                         formData.subject
                       )}&body=${encodeURIComponent(
                         `Hi Chirag,\n\n${formData.message}\n\n— ${formData.name} (${formData.email})`
@@ -247,23 +280,23 @@ export default function Contact() {
                       style={{ textDecoration: 'underline', color: '#93c5fd' }}
                     >
                       open your email client
-                    </a>
-                    .
+                    </a>{' '}
+                    with this message pre-filled.
                   </span>
                 </div>
               ) : (
                 <div className="form-notice">
                   <Info size={18} style={{ flexShrink: 0, marginTop: 2 }} />
                   <span>
-                    Frontend validation is active. Connect a backend or email service (e.g.
-                    EmailJS or Formspree) to enable direct form submission.
+                    Frontend validation is active. Submitting prepares a pre-filled email draft for{' '}
+                    {PERSONAL_INFO.email} without pretending to send via a backend.
                   </span>
                 </div>
               )}
 
               <button type="submit" className="btn btn-primary">
                 <Send size={16} />
-                <span>Validate Message</span>
+                <span>Validate &amp; Prepare Email</span>
               </button>
             </form>
           </motion.div>

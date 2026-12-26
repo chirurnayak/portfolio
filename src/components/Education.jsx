@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { GraduationCap } from 'lucide-react';
+import { GraduationCap, MapPin, Award } from 'lucide-react';
 import { EDUCATION } from '../data/portfolioData';
 
 export default function Education() {
@@ -16,7 +16,7 @@ export default function Education() {
           <span className="section-eyebrow">Education</span>
           <h2 className="section-title">Academic Background</h2>
           <p className="section-subtitle">
-            My academic progression in engineering and foundational science education.
+            Academic qualifications in Information Science and Engineering and CBSE schooling.
           </p>
         </motion.div>
 
@@ -49,7 +49,17 @@ export default function Education() {
                     {edu.degree} &mdash; {edu.field}
                   </h3>
                   <p className="timeline-org">{edu.institution}</p>
-                  <p className="timeline-desc">{edu.detail}</p>
+                  <div className="education-meta-row">
+                    <span className="education-score">
+                      <Award size={14} />
+                      {edu.score}
+                    </span>
+                    <span className="education-location">
+                      <MapPin size={14} />
+                      {edu.location}
+                    </span>
+                  </div>
+                  {edu.status && <p className="timeline-desc">{edu.status}</p>}
                 </div>
               </motion.article>
             );

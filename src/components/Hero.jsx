@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion';
-import { ArrowRight, Github, Linkedin, Mail, Terminal, Sparkles } from 'lucide-react';
+import { ArrowRight, Github, Linkedin, Mail, Terminal, GraduationCap, Download } from 'lucide-react';
 import { PERSONAL_INFO } from '../data/portfolioData';
+import profilePhoto from '../assets/chirag-profile.jpg';
 
 const containerVariants = {
   hidden: { opacity: 0 },
@@ -34,12 +35,12 @@ export default function Hero() {
           <motion.div variants={itemVariants}>
             <span className="status-badge">
               <span className="status-dot" aria-hidden="true" />
-              Open to Opportunities
+              Open to Internship Opportunities
             </span>
           </motion.div>
 
           <motion.h1 className="hero-title" variants={itemVariants}>
-            Hi, I&apos;m <span className="gradient-text">Chirag Nayak.</span>
+            Hi, I&apos;m <span className="gradient-text">Chirag R Nayak.</span>
           </motion.h1>
 
           <motion.p className="hero-subtitle" variants={itemVariants}>
@@ -54,6 +55,14 @@ export default function Hero() {
             <a href="#projects" className="btn btn-primary">
               <span>Explore My Work</span>
               <ArrowRight size={17} />
+            </a>
+            <a
+              href="/Chirag_R_Nayak_Resume.pdf"
+              download="Chirag_R_Nayak_Resume.pdf"
+              className="btn btn-secondary"
+            >
+              <Download size={17} />
+              <span>Download Resume</span>
             </a>
             <a href="#contact" className="btn btn-secondary">
               <Mail size={17} />
@@ -81,6 +90,13 @@ export default function Hero() {
             >
               <Linkedin size={19} />
             </a>
+            <a
+              href={`mailto:${PERSONAL_INFO.email}`}
+              className="social-icon-btn"
+              aria-label="Email Chirag R Nayak"
+            >
+              <Mail size={19} />
+            </a>
           </motion.div>
         </motion.div>
 
@@ -98,112 +114,43 @@ export default function Hero() {
             transition={{ duration: 4, repeat: Infinity, ease: 'easeInOut' }}
           >
             <Terminal size={15} color="#60A5FA" />
-            <span>Java &bull; React &bull; Python</span>
+            <span>Java &bull; Python &bull; React</span>
           </motion.div>
 
-          <div className="dev-card" aria-label="Developer profile summary card">
-            <div className="dev-card-header">
-              <div className="window-dots" aria-hidden="true">
-                <span className="window-dot dot-red" />
-                <span className="window-dot dot-yellow" />
-                <span className="window-dot dot-green" />
-              </div>
-              <span className="dev-card-filename">developer.config.js</span>
+          <div className="hero-portrait-card">
+            <div className="hero-portrait-frame">
+              <img
+                src={profilePhoto}
+                alt="Chirag R Nayak — Information Science and Engineering Student"
+                className="hero-portrait-img"
+              />
             </div>
 
-            <div className="dev-card-body">
-              <div className="code-line">
-                <span className="line-num">1</span>
-                <span>
-                  <span className="tok-kw">const</span>{' '}
-                  <span className="tok-var">developer</span>{' '}
-                  <span className="tok-punct">=</span>{' '}
-                  <span className="tok-punct">{'{'}</span>
+            <div className="hero-portrait-info">
+              <div className="hero-portrait-identity">
+                <span className="hero-portrait-name">{PERSONAL_INFO.name}</span>
+                <span className="hero-portrait-role">
+                  <GraduationCap size={14} />
+                  B.E. ISE &bull; Class of {PERSONAL_INFO.graduation}
                 </span>
               </div>
-              <div className="code-line">
-                <span className="line-num">2</span>
-                <span>
-                  &nbsp;&nbsp;<span className="tok-prop">name</span>
-                  <span className="tok-punct">:</span>{' '}
-                  <span className="tok-str">&apos;Chirag R Nayak&apos;</span>
-                  <span className="tok-punct">,</span>
-                </span>
-              </div>
-              <div className="code-line">
-                <span className="line-num">3</span>
-                <span>
-                  &nbsp;&nbsp;<span className="tok-prop">degree</span>
-                  <span className="tok-punct">:</span>{' '}
-                  <span className="tok-str">&apos;B.E. ISE&apos;</span>
-                  <span className="tok-punct">,</span>
-                </span>
-              </div>
-              <div className="code-line">
-                <span className="line-num">4</span>
-                <span>
-                  &nbsp;&nbsp;<span className="tok-prop">location</span>
-                  <span className="tok-punct">:</span>{' '}
-                  <span className="tok-str">&apos;Mangalore, IN&apos;</span>
-                  <span className="tok-punct">,</span>
-                </span>
-              </div>
-              <div className="code-line">
-                <span className="line-num">5</span>
-                <span>
-                  &nbsp;&nbsp;<span className="tok-prop">graduation</span>
-                  <span className="tok-punct">:</span>{' '}
-                  <span className="tok-num">2028</span>
-                  <span className="tok-punct">,</span>
-                </span>
-              </div>
-              <div className="code-line">
-                <span className="line-num">6</span>
-                <span>
-                  &nbsp;&nbsp;<span className="tok-prop">focus</span>
-                  <span className="tok-punct">:</span>{' '}
-                  <span className="tok-punct">[</span>
-                  <span className="tok-str">&apos;Full-Stack&apos;</span>
-                  <span className="tok-punct">,</span>{' '}
-                  <span className="tok-str">&apos;Java&apos;</span>
-                  <span className="tok-punct">,</span>{' '}
-                  <span className="tok-str">&apos;AI&apos;</span>
-                  <span className="tok-punct">]</span>
-                </span>
-              </div>
-              <div className="code-line">
-                <span className="line-num">7</span>
-                <span>
-                  <span className="tok-punct">{'}'}</span>
-                  <span className="tok-punct">;</span>
-                </span>
-              </div>
-            </div>
 
-            <div className="dev-card-footer">
-              <div className="dev-stat">
-                <span className="dev-stat-value">3rd Year</span>
-                <span className="dev-stat-label">B.E. ISE</span>
-              </div>
-              <div className="dev-stat">
-                <span className="dev-stat-value">6+</span>
-                <span className="dev-stat-label">Projects</span>
-              </div>
-              <div className="dev-stat">
-                <span className="dev-stat-value">2028</span>
-                <span className="dev-stat-label">Graduating</span>
+              <div className="dev-card-footer">
+                <div className="dev-stat">
+                  <span className="dev-stat-value">3rd Year</span>
+                  <span className="dev-stat-label">ISE</span>
+                </div>
+                <div className="dev-stat">
+                  <span className="dev-stat-value">{PERSONAL_INFO.cgpa}</span>
+                  <span className="dev-stat-label">CGPA</span>
+                </div>
+                <div className="dev-stat">
+                  <span className="dev-stat-value">4+</span>
+                  <span className="dev-stat-label">Projects</span>
+                </div>
               </div>
             </div>
           </div>
-
-          <motion.div
-            className="floating-pill floating-pill-bottom"
-            animate={{ y: [0, 6, 0] }}
-            transition={{ duration: 4.5, repeat: Infinity, ease: 'easeInOut' }}
-          >
-            <Sparkles size={15} color="#A78BFA" />
-            <span>CEATHERION-2026 Runner-Up</span>
-          </motion.div>
         </motion.div>
       </div>
     </section>

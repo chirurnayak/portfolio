@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Terminal, Layout, Database, BookOpen, Wrench } from 'lucide-react';
+import { Terminal, Layout, Database, BookOpen, Wrench, Users } from 'lucide-react';
 import { SKILL_CATEGORIES } from '../data/portfolioData';
 
 const CATEGORY_ICONS = {
@@ -8,6 +8,7 @@ const CATEGORY_ICONS = {
   Database,
   BookOpen,
   Wrench,
+  Users,
 };
 
 export default function Skills() {
@@ -24,7 +25,7 @@ export default function Skills() {
           <span className="section-eyebrow">Technical Skills</span>
           <h2 className="section-title">Technologies &amp; Core Foundations</h2>
           <p className="section-subtitle">
-            Languages, frameworks, databases, and computer science concepts I work with.
+            Languages, frameworks, databases, computer science fundamentals, and collaborative skills.
           </p>
         </motion.div>
 
