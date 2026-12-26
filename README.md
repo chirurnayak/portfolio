@@ -27,8 +27,6 @@ I enjoy exploring new technologies, developing applications and continuously imp
 | ExamMate AI | AI-powered examination preparation assistant |
 | Trinetra | AI-assisted accessibility solution for visually impaired individuals |
 | Smart Receipt Analysis System | Receipt information extraction and transaction management |
-| Train Seat Reservation | Java-based train reservation application |
-| ATM Interface | Java-based ATM simulation |
 | To-Do List | Task management application |
 
 ## Achievements
