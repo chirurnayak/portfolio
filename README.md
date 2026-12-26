@@ -7,6 +7,7 @@ I'm a third-year Information Science and Engineering student at **Canara Enginee
 I enjoy exploring new technologies, developing meaningful projects and continuously improving my technical skills.
 
 ---
+
 ## 🚀 About Me
 
 - 🎓 Pursuing B.E. in Information Science and Engineering (2024–2028).
